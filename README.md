@@ -199,7 +199,7 @@ $ nba-go player Curry -p
 ##### `-c` or `--compare`
 
 Get and compare the stats from multiple players. The better stat will be highlighted in green to make comparing easier.
-When listing the multiple names they must be in quotes and seperated by commas. Can be combined with the -i, -r, and -p flags.
+When listing the multiple names they must be in quotes and separated by commas. Can be combined with the -i, -r, and -p flags.
 
 ```
 $ nba-go player "Lebron James, Stephen Curry, James Harden" -c -i -r -p
